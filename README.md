@@ -19,3 +19,4 @@ applicant registration, admin panel and public voting.
 - GSAP and Lenis for motion
 - Paystack for payments
 
+

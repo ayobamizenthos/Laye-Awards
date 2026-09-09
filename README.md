@@ -18,3 +18,4 @@ applicant registration, admin panel and public voting.
 - Tailwind CSS
 - GSAP and Lenis for motion
 - Paystack for payments
+

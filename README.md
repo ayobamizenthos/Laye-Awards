@@ -1,22 +1,19 @@
-## LAYEAWARDS
+**Laye Awards**
 
-The official website of the Lagos Young Entrepreneurs Awards: public site,
-applicant registration, admin panel and public voting.
+The official website of the Lagos Young Entrepreneurs Awards: public site, applicant registration, admin panel and public voting.
 
-### Features
+**Features**
 
-- Editorial public site with categories, gallery and blog
+- Public site with categories, gallery and blog
 - Applicant registration and application submission
-- Paystack-powered paid voting on the public ballot
+- Paid voting on the public ballot via Paystack
 - Live nominee profiles with running vote counts
 - Admin panel to review applications, manage nominees and members
-- Automated email notifications for applicants and nominees
+- Automated emails for applicants and nominees
 
-### Tech stack
+**Tech stack**
 
 - Next.js, React, TypeScript
 - Tailwind CSS
 - GSAP and Lenis for motion
 - Paystack for payments
-
-

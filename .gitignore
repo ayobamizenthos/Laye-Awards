@@ -30,9 +30,6 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-.claude/
-.mcp.json
-CLAUDE.md
 docs/
 agent-skills-main.zip
 
